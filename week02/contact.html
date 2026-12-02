@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <main>
+        <h1>ติดต่อเรา</h1>
+        <form action="#" method="POST">
+            <fieldset>
+                <legend>แบบฟอร์มติดต่อ</legend>
+                <Table>
+                    <tr>
+                        <td><label for="name">ชื่อ</label></td>
+                        <td><input type="text" id="name" name="name" required /></td>
+
+                    </tr>
+
+                    <tr>
+                        <td><label for="email">อีเมล</label></td>
+                        <td><input type="email" id="email" name="email" required /></td>
+
+                    </tr>
+
+                    <tr>
+                        <td><label for="topic">หัวข้อ</label></td>
+                        <td><select id="topic" name="topic">
+                                <option value="question">สอบถามทั่วไป</option>
+                                <option value="complaint">แจ้งปัญหา</option>
+                            </select></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="phone">เบอร์โทรศัพท์</label></td>
+                        <td><input type="tel" id="phone" name="phone" placeholder="0812345678" pattern="0[0-9]{9}"
+                                maxlength="10" required /></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="message">ข้อความ</label></td>
+                        <td><textarea id="message" name="message" rows="5" required></textarea></td>
+                    </tr>
+
+                    <tr>
+                        <td></td>
+                        <td><button type="submit">ส่งข้อความ</button><button type="button"
+                                aria-label="ปิดแบบฟอร์มติดต่อ">×</button>
+                        </td>
+
+                    </tr>
+
+                </Table>
+
+
+            </fieldset>
+
+        </form>
+    </main>
+</body>
+
+</html>
